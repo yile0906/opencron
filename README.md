@@ -1,3 +1,5 @@
+
+
 ## opencron
 
     
@@ -33,7 +35,7 @@ opencron的出现将彻底的解决上面所有问题.功能如下:
 
 ## 运行环境
 
-Java JDK 1.7 or greater
+Java JDK 1.6 or greater
 http://www.oracle.com/technetwork/java/javase/overview/index.html
 
 Tomcat server 7.0 or greater
@@ -107,4 +109,3 @@ jdbc.password=${password}
 ```  
 
 更多问题请加入opencron交流群156429713,欢迎大家加入
-    
